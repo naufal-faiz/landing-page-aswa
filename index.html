@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aswa Mandiri - Temukan hunian anda</title>
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo">
+                <img src="img/Logo Aswa Lengkap 4.png" alt="Aswa mandiri Logo">
+                <h1>Aswa Mandiri</h1>
+            </div>
+        </div>
+
+        <nav>
+            <div class="dropdown">
+                <a href="#" class="dropdown-btn">Lihat ▼</a>
+                <ul class="li-navbar">
+                    <li><a href="#recomendation">Populer</a></li>
+                    <li><a href="#village">Perumahan</a></li>
+                    <li><a href="#leads">Tawarkan</a></li>
+                    <li><a href="#review">Ulasan</a></li>
+                </ul>
+            </div>
+            <ul class="account">
+                <li><span id="usernameElement"></span></li>
+                <li><button type="button" id="outButton" onclick="logOut()">Logout</button></li>
+                <li><button type="button" id="logButton" onclick="logPage()">Login</button></li>
+                <li><button type="button" id="regButton" onclick="regPage()">Register</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="content">
+            <!-- CAROUSEL START -->
+            <div class="carousel">
+                <div class="slider">
+                    <div class="slides">
+                        <input type="radio" name="radio-btn" id="radio1">
+                        <input type="radio" name="radio-btn" id="radio2">
+                        <input type="radio" name="radio-btn" id="radio3">
+
+                        <div class="slide first">
+                            <img src="img/Gambar1.png" alt="Family Suites">
+                        </div>
+                        <div class="slide">
+                            <img src="img/Gambar2.png" alt="Padma">
+                        </div>
+                        <div class="slide">
+                            <img src="img/Gambar3.png" alt="Canyon">
+                        </div>
+
+                    </div>
+
+                    <div class="navigation-auto">
+                        <div class="auto-btn1"></div>
+                        <div class="auto-btn2"></div>
+                        <div class="auto-btn3"></div>
+                    </div>
+                    <div class="navigation-manual">
+                        <label for="radio1" class="manual-btn"></label>
+                        <label for="radio2" class="manual-btn"></label>
+                        <label for="radio3" class="manual-btn"></label>
+                    </div>
+                </div>
+            </div>
+            <!-- CAROUSEL END -->
+
+            <article class="target" id="recomendation">
+                <div class="recomendation-title">
+                    <h2 class="title">Paling banyak dicari</h2>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <div class="img-content">
+                            <img src="img/Gambar3.png" alt="Canyon">
+                        </div>
+                        <h2>Canyon 39/60</h2>
+                        <p class="price">Rp, 810.000.000</p>
+                        <p>Jl. Pulo Timaha, Babelan</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="img-content">
+                            <img src="img/Gambar1.png" alt="Family Suites">
+                        </div>
+                        <h2>Family Suites 43/72</h2>
+                        <p class="price">Rp, 810.000.000</p>
+                        <p>Jl. Pertamina Raya Kedaung, Kedung Pengawas</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="img-content">
+                            <img src="img/Gambar2.png" alt="Padma">
+                        </div>
+                        <h2>Padma 35/60</h2>
+                        <p class="price">Rp, 550.000.000</p>
+                        <p>Jl. Pisangan, Satriamekar</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- RANGED START -->
+            <article class="target" id="village">
+                <div class="ranged-title">
+                    <h2 class="title">Perumahan Yang Kami Jangkau</h2>
+                </div>
+                <div class="ranged">
+                    <div class="ranged-img">
+                        <img src="img/Gambar10.png" alt="SR">
+                    </div>
+                    <div class="ranged-img">
+                        <img src="img/JID2021005924.jpg" alt="Grand Duta City">
+                    </div>
+                    <div class="ranged-img">
+                        <img src="img/02d2c2e969cb4c.png" alt="Panjibuwono">
+                    </div>
+                    <div class="ranged-img">
+                        <img src="img/1623385293_60c2e4cd44dd4ads_logo_2587.png" alt="Darmawangsa">
+                    </div>
+                    <div class="ranged-img">
+                        <img src="img/Suropati-logo.png" alt="Suropati Residence">
+                    </div>
+                </div>
+            </article>
+            <!-- RANGED END -->
+
+            <article id="leads">
+                <section class="leads-container">
+                    <div class="leads-img">
+                        <img src="img/icon/icon 1.png" alt="Property Icon">
+                    </div>
+
+                    <div class="leads-content">
+                        <h3>Ingin menjual atau menyewakan properti anda?</h3>
+                        <p>Tayangkan iklan dengan beberapa langkah</p>
+                        <button type="button">Pasang Iklan</button>
+                    </div>
+                </section>
+            </article>
+
+            <article class="target" id="review">
+                <div class="review-title">
+                    <h2 class="title">Ulasan</h2>
+                </div>
+
+                <div class="review">
+                    <div class="review-container">
+                        <div class="review-content">
+                            <p><q>Dengan adanya website aswa memudahkan saya untuk mencari tempat tinggal di daerah
+                                    sekitar
+                                    yang
+                                    ingin saya tempati.</q></p>
+                        </div>
+
+                        <div class="user">
+                            <img src="img/icon/icon 3.png" alt="User">
+                            <p>User 1</p>
+                        </div>
+                    </div>
+                    <div class="review-container">
+                        <div class="review-content">
+                            <p><q>Aswa website sangat membantu, saya jadi bisa menemukan rumah yang saya impikan
+                                    dibekasi tanpa pusing untuk survey ke segala tempat</q></p>
+                        </div>
+
+                        <div class="user">
+                            <img src="img/icon/icon 3.png" alt="User">
+                            <p>User 2</p>
+                        </div>
+                    </div>
+                    <div class="review-container">
+                        <div class="review-content">
+                            <p><q>Terimakasih aswa karena telah membantu saya menemukan rumah cluster dekat dengan rumah
+                                    Ibu saya.</q></p>
+                        </div>
+
+                        <div class="user">
+                            <img src="img/icon/icon 3.png" alt="User">
+                            <p>User 3</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <aside>
+            <article>
+                <h2 class="title">Bank Partners</h2>
+
+                <section>
+                    <div class="image-bank">
+                        <img src="img/bank/Gambar8.png" alt="BTN Syariah">
+                        <img src="img/bank/Gambar7.png" alt="BTN">
+                        <img src="img/bank/Gambar6.png" alt="BSI">
+                        <img src="img/bank/Gambar5.png" alt="Mandiri">
+                        <img src="img/bank/Gambar4.png" alt="BJB">
+                        <img src="img/bank/Gambar3.png" alt="Danamon">
+                        <img src="img/bank/Gambar2.png" alt="BRI">
+                        <img src="img/bank/Gambar1.png" alt="OCBC NISP">
+                </section>
+                </div>
+            </article>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="social-media">
+            <div class="title-footer">
+                <h2>Social Media</h2>
+            </div>
+            <div class="content">
+                <a href="instagram.com"><img src="img/icon/icon 4.png" alt="Instagram Icon" class="footer-icon"></a>
+                <a href="facebook.com"><img src="img/icon/icon 5.png" alt="Facebook Icon" class="footer-icon"></a>
+                <a href="tiktok.com"><img src="img/icon/icon 6.png" alt="Instagram Icon" class="footer-icon"></a>
+            </div>
+        </div>
+
+        <div class="about">
+            <div class="title-footer">
+                <h2>Tentang</h2>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Hak Cipta</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contact">
+            <div class="title-footer">
+                <h2>Kontak</h2>
+            </div>
+            <div class="content">
+                <ul>
+                    <li><img src="img/icon/icon 7.png" alt="Telp Icon" class="footer-icon">
+                        <span>021 - 1199-9911</span>
+                    </li>
+                    <li><img src="img/icon/whatsapp.svg" alt="Whatsapp Icon" class="footer-icon">
+                        <span>0838-3808-8038</span>
+                    </li>
+                    <li><img src="img/icon/whatsapp.svg" alt="Whatsapp Icon" class="footer-icon">
+                        <span>0895-9058-0985</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+<script>
+    const username = localStorage.getItem('Username');
+    const loginButton = document.getElementById("logButton");
+    const registerButton = document.getElementById("regButton");
+    const accountContainer = document.querySelector(".account");
+    const usernameElement = document.getElementById("usernameElement");
+    const outButton = document.getElementById("outButton");
+    usernameElement.style.display = "none"
+
+    if (username) {
+        loginButton.style.display = "none";
+        registerButton.style.display = "none";
+        usernameElement.style.display = "block"
+
+        usernameElement.textContent = username;
+        usernameElement.addEventListener('click', () => {
+            outButton.style.display = "block"
+        })
+        setInterval(() => {
+            outButton.style.display = "none"
+        }, 5000)
+        accountContainer.append(usernameElement);
+
+        usernameElement.style.fontSize = "18px"
+        usernameElement.style.color = "var(--txt-primary)"
+        usernameElement.style.cursor = "pointer"
+    }
+
+    let counter = 1;
+    setInterval(() => {
+        document.querySelector("#radio" + counter).checked = true;
+        counter++;
+        if (counter > 3) {
+            counter = 1
+        }
+    }, 3000)
+
+    const logPage = () => {
+        location.href = "Login Register/login page.html"
+    }
+
+    const regPage = () => {
+        location.href = "Login Register/register page.html"
+    }
+
+    const logOut = () => {
+        alert("Anda sudah logout, silahkan buat akun kembali!")
+        localStorage.removeItem("Username")
+        localStorage.removeItem("Email")
+        localStorage.removeItem("Password")
+        location.reload()
+    }
+</script>
+
+</html>

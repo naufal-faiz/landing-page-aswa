@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk Ke Aswa Mandiri</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <form class="card">
+        <table class="card-content">
+            <tr>
+                <th colspan="2"><h1 class="title">LOGIN</h1></th>
+            </tr>
+            <tr>
+                <td><input type="email" id="userLogin" placeholder="Email"></td>
+            </tr>
+            <tr>
+                <td><input type="password" id="passLogin" placeholder="Password"></td>
+            </tr>
+            <tr align="center">
+                <td><button type="button" onclick="login()" id="logButton">Masuk</button></td>
+            </tr>
+        </table>
+    </form>
+    <p>Belum punya akun? <a href="register page.html">Buat disini</a></p></td>
+    <p id="wrongInput">username atau password salah!</p>
+</body>
+<script>
+    function login() {
+    let userLogin = document.getElementById("userLogin")
+    let passLogin = document.getElementById("passLogin")
+    let wrongInput = document.getElementById("wrongInput")
+    localStorage.getItem("Email")
+    localStorage.getItem("Password")
+
+    if(userLogin.value == localStorage.getItem("Email") && passLogin.value == localStorage.getItem("Password")) {
+        alert("Anda berhasil login!")
+        location.href = "../index.html"
+    } else {
+        wrongInput.style.display = "block"
+        setInterval(() => {
+            wrongInput.style.display = "none"
+        }, 2000)
+    }
+    }
+</script>
+</html>

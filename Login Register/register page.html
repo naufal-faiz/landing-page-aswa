@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Akun ke Aswa!</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <form class="card">
+        <table class="card-content">
+            <tr>
+                <th colspan="2"><h1 class="title">REGISTER</h1></th>
+            </tr>
+            <tr>
+                <td><input type="text" id="userReg" placeholder="Username" maxlength="10"></td>
+            </tr>
+            <tr>
+                <td><input type="email" id="emailReg" placeholder="Email"></td>
+            </tr>
+            <tr>
+                <td><input type="password" id="passReg" placeholder="Password"></td>
+            </tr>
+            <tr align="center">
+                <td><button type="button" onclick="register()" id="regButton">Buat</button></td>
+            </tr>
+        </table>
+    </form>
+    <p>Sudah punya akun? <a href="login page.html">Login disni</a></p>
+    <p id="wrongInput">Pastikan bahwa anda mengisi dengan benar.</p>
+</body>
+<script type="text/javascript">
+    let userReg = document.getElementById("userReg")
+    let passReg = document.getElementById("passReg")
+    let emailReg = document.getElementById("emailReg")
+    let wrongInput = document.getElementById("wrongInput")
+    
+    function register() {
+        localStorage.setItem("Username", userReg.value)
+        localStorage.setItem("Email", emailReg.value)
+        localStorage.setItem("Password", passReg.value)
+
+        if(userReg.value == "" || emailReg.value == "" || passReg.value == "") {
+            wrongInput.style.display = "block"
+            setInterval(() => {
+                wrongInput.style.display = "none"
+            }, 2000)
+            localStorage.removeItem("Username")
+            localStorage.removeItem("Email")
+            localStorage.removeItem("Password")
+        } else {
+            alert("Akun berhasil dibuat!")
+            location.href = "login page.html"
+        }
+    }
+</script>
+</html>
